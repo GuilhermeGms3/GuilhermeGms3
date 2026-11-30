@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guilhermegms3/">
+  <a href="www.linkedin.com/in/guilherme-aires-gomes-0b5929341">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050505" alt="LinkedIn" />
   </a>
   <a href="https://gitlab.com/GuilhermeGms3">
