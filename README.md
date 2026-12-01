@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/guilherme-aires-gomes-0b5929341">
+  <a href="https://www.linkedin.com/in/guilherme-aires-gomes-0b5929341/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050505" alt="LinkedIn" />
   </a>
   <a href="https://gitlab.com/GuilhermeGms3">
@@ -33,7 +33,7 @@
 
 root@github:~$ &#9608;
 </pre>
-    </td>
+</td>
     <td width="42%" valign="top">
       <h3><code>about.me</code></h3>
 <pre>
@@ -44,7 +44,7 @@ current_mode : learn -&gt; build -&gt; measure
 mission      : reduce toil with useful tools
 approach     : clarity, security, consistency
 </pre>
-    </td>
+</td>
   </tr>
 </table>
 
@@ -61,41 +61,41 @@ approach     : clarity, security, consistency
 <table>
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="./assets/icons/csharp-icon.svg" alt="icon" width="65" height="65" />
       <br>C#
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="./assets/icons/python-icon.svg" alt="icon" width="65" height="65" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="./assets/icons/js-icon.svg" alt="icon" width="65" height="65" />
       <br>Javascript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="./assets/icons/cpp-icon.svg" alt="icon" width="65" height="65" />
       <br>C++
     </td>
        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
+        <img src="./assets/icons/django-icon.svg" alt="icon" width="65" height="65" />
       <br>Django
     </td>
        <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65" alt="GitHub" />
+        <img src="./assets/icons/github-icon.svg" width="65" height="65" alt="GitHub" />
       <br>Github
     </td>
           <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="65" height="65" alt="Rest API" />
+        <img src="./assets/icons/restapi-icon.svg" width="65" height="65" alt="Rest API" />
       <br>Rest API
     </td>
           <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="65" height="65" alt="Rest API" />
+        <img src="./assets/icons/docker-icon.svg" width="65" height="65" alt="Rest API" />
       <br>Docker
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="50" height="50" />
+        <img src="./assets/icons/nginx-icon.svg" alt="icon" width="50" height="50" />
       <br>Nginx
     </td>
   </tr>
