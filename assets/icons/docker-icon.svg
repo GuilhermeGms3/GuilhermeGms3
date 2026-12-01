@@ -47,6 +47,7 @@
         animation: third-floor-ani 5s ease-in infinite;
       }
 
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <g id="docker-icon">

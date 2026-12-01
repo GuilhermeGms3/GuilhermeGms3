@@ -1,5 +1,10 @@
 
   <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <style>
+    svg > path { transform-box: fill-box; transform-origin: center; animation: rock 4.2s ease-in-out infinite; }
+    @keyframes rock { 0%,60%,100% { transform: rotate(0); } 72% { transform: rotate(-8deg); } 85% { transform: rotate(7deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
 
         <g transform="translate(0, 0)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">

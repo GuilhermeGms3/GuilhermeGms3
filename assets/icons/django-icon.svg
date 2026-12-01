@@ -1,5 +1,10 @@
 
   <svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <style>
+    svg > path { transform-box: fill-box; transform-origin: center; animation: breathe 3.8s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { transform: scale(.94); } 50% { transform: scale(1.03); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
 
         <g transform="translate(0, 0)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">

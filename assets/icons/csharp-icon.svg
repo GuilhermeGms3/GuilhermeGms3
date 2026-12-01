@@ -57,6 +57,7 @@
         animation: sharp-1-rotate 5s infinite;
       }
 
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
   <circle class="csharp-arc" cx="30" cy="50" r="20"></circle>
